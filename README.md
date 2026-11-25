@@ -22,7 +22,7 @@ Connects your WordPress site to your ConvertFlow account
 
 ### Requirements
 
-- Node v22.22.2+
+- Node v20+ (LTS)
 - NPM v10+
 
 If using (nvm)[https://github.com/nvm-sh/nvm], run the following command to update to the latest Node version:
