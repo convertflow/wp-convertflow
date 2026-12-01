@@ -5,7 +5,7 @@
   "scripts": {
     "build": "wp-scripts build assets/js/blocks.js --output-path=assets/js/min"
   },
-  "author": "BizBudding",
+  "author": "ConvertFlow",
   "dependencies": {},
   "devDependencies": {
     "@wordpress/scripts": "^37.2.0"
